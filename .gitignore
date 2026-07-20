@@ -216,3 +216,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and downloaded models
+data/
+data.zip
+*.csv
+*.onnx
+*.onnx.data
+
+# macOS
+.DS_Store
